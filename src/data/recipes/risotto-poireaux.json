@@ -1,0 +1,34 @@
+{
+  "id": "risotto-poireaux",
+  "title": "Risotto aux poireaux",
+  "description": "Un risotto crémeux où les poireaux, fondus doucement au beurre, se mêlent au riz nacré, au vin blanc et au parmesan. Simple, doux et réconfortant.",
+  "tags": ["végétarien", "sans gluten", "automne", "hiver"],
+  "category": "main",
+  "sortKey": "Risotto",
+  "baseServings": 4,
+  "prepTime": 15,
+  "cookTime": 35,
+  "createdAt": "2026-11-28",
+  "nutrition": { "kcal": 520, "protein": 12, "proteinAdjusted": 10 },
+  "ingredients": [
+    { "name": "Riz à risotto (arborio ou carnaroli)", "amount": 320, "unit": "g" },
+    { "name": "Poireaux", "amount": 500, "unit": "g" },
+    { "name": "Échalote", "amount": 1, "unit": "" },
+    { "name": "Bouillon de légumes", "amount": 1200, "unit": "ml" },
+    { "name": "Vin blanc sec", "amount": 100, "unit": "ml" },
+    { "name": "Beurre", "amount": 40, "unit": "g" },
+    { "name": "Huile d'olive", "amount": 1, "unit": "cuillère à soupe" },
+    { "name": "Parmesan râpé", "amount": 60, "unit": "g" },
+    { "name": "Sel", "amount": null, "unit": "au goût" },
+    { "name": "Poivre noir", "amount": null, "unit": "au goût" }
+  ],
+  "steps": [
+    "Couper les racines et le vert foncé des poireaux, en gardant le blanc et le vert tendre. Les fendre en deux dans la longueur, les rincer soigneusement sous l'eau pour retirer la terre, puis les émincer finement. Ciseler l'échalote.",
+    "Porter le bouillon à frémissement dans une casserole et le maintenir chaud à feu très doux pendant toute la cuisson.",
+    "Dans une grande sauteuse, faire fondre la moitié du beurre avec l'huile à feu moyen. Faire suer l'échalote 2 minutes, puis ajouter les poireaux avec une pincée de sel. Couvrir et cuire 8 à 10 minutes en remuant de temps en temps, jusqu'à ce qu'ils soient fondants sans colorer.",
+    "Ajouter le riz et le faire nacrer 2 minutes en remuant, jusqu'à ce que les grains deviennent translucides sur les bords. Verser le vin blanc et remuer jusqu'à ce qu'il soit absorbé.",
+    "Ajouter une louche de bouillon chaud et remuer jusqu'à absorption, puis continuer louche par louche pendant 18 à 20 minutes, jusqu'à ce que le riz soit tendre mais encore légèrement ferme au cœur. Il peut rester un peu de bouillon.",
+    "Hors du feu, ajouter le reste du beurre bien froid, coupé en dés, et le parmesan. Mélanger vigoureusement, couvrir et laisser reposer 2 minutes. Poivrer, rectifier le sel et servir aussitôt : le risotto doit être crémeux et onduler dans l'assiette."
+  ],
+  "footnote": "Le bouillon doit rester chaud : un bouillon froid stoppe la cuisson du riz et le rend pâteux. Ne pas rincer le riz, c'est son amidon qui fait le crémeux. Certains bouillons en cube contiennent du gluten, et le parmesan AOP est fabriqué avec de la présure animale : vérifier les étiquettes si besoin. Pour un plat plus complet, ajouter 200 g de petits pois avec les dernières louches de bouillon et servir chaque assiette avec un œuf poché (environ +8 g de protéines assimilables par portion)."
+}

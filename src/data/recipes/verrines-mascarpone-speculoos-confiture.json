@@ -1,0 +1,32 @@
+{
+  "id": "verrines-mascarpone-speculoos-confiture",
+  "title": "Verrines mascarpone, spéculoos & confiture",
+  "description": "Des couches de spéculoos concassés, de confiture de fruits rouges et d'une crème mascarpone-vanille légère comme une chantilly. Un dessert sans cuisson, façon tiramisu, prêt en 20 minutes.",
+  "tags": ["végétarien", "printemps", "été", "automne", "hiver"],
+  "category": "dessert",
+  "sortKey": "Verrines",
+  "baseServings": 6,
+  "servingsLabel": "Verrines",
+  "prepTime": 20,
+  "cookTime": 0,
+  "restTime": 120,
+  "createdAt": "2026-11-28",
+  "nutrition": { "kcal": 500, "protein": 4, "proteinAdjusted": 4 },
+  "ingredients": [
+    { "name": "Mascarpone", "amount": 250, "unit": "g" },
+    { "name": "Crème liquide entière, très froide", "amount": 200, "unit": "ml" },
+    { "name": "Sucre glace", "amount": 40, "unit": "g" },
+    { "name": "Extrait de vanille", "amount": 1, "unit": "cuillère à café" },
+    { "name": "Spéculoos", "amount": 150, "unit": "g" },
+    { "name": "Confiture de framboises (ou de fruits rouges)", "amount": 180, "unit": "g" }
+  ],
+  "steps": [
+    "Dans un saladier, fouetter le mascarpone avec le sucre glace et la vanille pour l'assouplir.",
+    "Dans un autre saladier, monter la crème bien froide en chantilly ferme. L'incorporer délicatement au mascarpone à la maryse, en soulevant la masse pour garder la légèreté.",
+    "Concasser grossièrement les spéculoos (dans un sac de congélation, au rouleau à pâtisserie) en gardant quelques morceaux. Réserver un quart des miettes pour le décor.",
+    "Remuer la confiture pour la détendre ; si elle est très épaisse, ajouter une cuillerée d'eau.",
+    "Monter {portions} verrines : une couche de spéculoos, une couche de confiture, une couche de crème. Recommencer une seconde fois en terminant par la crème.",
+    "Réfrigérer au moins 2 heures. Parsemer des miettes de spéculoos réservées au moment de servir, pour qu'elles restent croquantes."
+  ],
+  "footnote": "Pour une version plus légère, remplacer la moitié du mascarpone par du skyr ou du fromage blanc (plus de protéines, moins de matières grasses). Variantes : confiture d'abricots, compote de pommes à la cannelle ou lemon curd. Les verrines se préparent la veille ; seul le décor de spéculoos s'ajoute au dernier moment."
+}
